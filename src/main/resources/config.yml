@@ -1,0 +1,103 @@
+# ════════════════════════════════════════════════
+#   LinkCommands - config.yml
+#   Supports & color codes everywhere.
+#   gui-slot: which inventory slot the book sits in
+#   gui-lore: lines shown when hovering the book
+# ════════════════════════════════════════════════
+
+# ── Menu GUI ──────────────────────────────────
+menu:
+  command: menu
+  title: "&8&lServer Menu"
+
+# ── Commands ──────────────────────────────────
+commands:
+
+  discord:
+    command: discord
+    permission: ""
+    no-permission: "&cNo permission."
+    gui-slot: 10
+    gui-name: "&3&lDiscord"
+    gui-lore:
+      - "&fJoin our community"
+      - "&fDiscord server!"
+      - ""
+      - "&3➜ &bhttps://discord.gg/yourlink"
+      - ""
+      - "&7Click to view link"
+    messages:
+      - ""
+      - "&3&l[ &bDiscord &3&l]"
+      - "&7Join our community Discord server!"
+      - "&3➜ &bhttps://discord.gg/yourlink"
+      - ""
+
+  vote:
+    command: vote
+    permission: ""
+    no-permission: "&cNo permission."
+    gui-slot: 12
+    gui-name: "&a&lVote"
+    gui-lore:
+      - "&fSupport the server"
+      - "&fby voting!"
+      - ""
+      - "&a➜ &2https://your-vote-link.com"
+      - ""
+      - "&7Click to view link"
+    messages:
+      - ""
+      - "&a&l[ &2Vote &a&l]"
+      - "&7Support the server by voting!"
+      - "&a➜ &2https://your-vote-link.com"
+      - ""
+
+  rules:
+    command: rules
+    permission: ""
+    no-permission: "&cNo permission."
+    gui-slot: 14
+    gui-name: "&b&lRules"
+    gui-lore:
+      - "&fRead our server rules"
+      - "&fbefore playing!"
+      - ""
+      - "&b1. &fNo griefing or stealing"
+      - "   &fApplies to claimed and"
+      - "   &funclaimed land."
+      - "&b2. &fBe friendly and respectful"
+      - "   &fTreat everyone with kindness."
+      - "   &fNo provoking, harassing,"
+      - "   &for drama."
+      - ""
+      - "&7Click to view all rules"
+    messages:
+      - ""
+      - "&b&l[ &fServer Rules &b&l]"
+      - "&b1. &fNo griefing or stealing."
+      - "   &fApplies to both claimed and unclaimed land."
+      - "&b2. &fBe friendly and respectful."
+      - "   &fTreat everyone with kindness."
+      - "   &fNo provoking, harassing, or drama."
+      - ""
+
+  store:
+    command: store
+    permission: ""
+    no-permission: "&cNo permission."
+    gui-slot: 16
+    gui-name: "&6&lStore"
+    gui-lore:
+      - "&fSupport us and"
+      - "&fgrab some perks!"
+      - ""
+      - "&6➜ &ehttps://your-store-link.com"
+      - ""
+      - "&7Click to view link"
+    messages:
+      - ""
+      - "&6&l[ &eStore &6&l]"
+      - "&7Support us and grab some perks!"
+      - "&6➜ &ehttps://your-store-link.com"
+      - ""

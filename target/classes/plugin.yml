@@ -1,0 +1,23 @@
+name: LinkCommands
+version: 1.0.0
+main: me.linkcommands.LinkCommands
+api-version: 1.21
+author: YourName
+description: Compact configurable link commands + GUI menu plugin.
+
+commands:
+  menu:
+    description: Opens the server link menu.
+    usage: /menu
+  discord:
+    description: Shows the Discord link.
+    usage: /discord
+  vote:
+    description: Shows the Vote link.
+    usage: /vote
+  rules:
+    description: Shows the Rules.
+    usage: /rules
+  store:
+    description: Shows the Store link.
+    usage: /store
