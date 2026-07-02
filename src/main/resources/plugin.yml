@@ -2,7 +2,7 @@ name: LinkCommands
 version: 1.0.0
 main: me.linkcommands.LinkCommands
 api-version: 1.21
-author: YourName
+author: Mctrrm
 description: Compact configurable link commands + GUI menu plugin.
 
 commands:
